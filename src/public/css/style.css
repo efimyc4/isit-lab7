@@ -1,0 +1,282 @@
+/* Готовое оформление. Менять не обязательно. */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #222;
+  margin: 0;
+}
+
+a { color: #2f80c9; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px 24px;
+  border-bottom: 1px solid #ddd;
+}
+
+.brand { font-weight: bold; font-size: 18px; color: #222; }
+.topbar nav a { margin-left: 18px; }
+
+.btn-small {
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: #2f80c9;
+  color: white !important;
+}
+
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+.footer { text-align: center; color: #888; font-size: 14px; padding: 20px; }
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-bottom: 20px; }
+.stats .card { margin-bottom: 0; text-align: center; }
+.stat-value { font-size: 36px; font-weight: bold; color: #2f80c9; }
+.stat-label { color: #777; }
+
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #ddd; }
+th { background: #eef1f5; }
+
+.badge { padding: 2px 10px; border-radius: 10px; font-size: 13px; background: #e8eef5; }
+.badge-in_progress { background: #fff2d6; }
+.badge-done { background: #dcf3e3; }
+
+.filters a { margin-right: 10px; padding: 3px 8px; border-radius: 4px; }
+.filters a.active { background: #2f80c9; color: white; }
+
+.form label { display: block; margin-top: 14px; font-weight: bold; }
+.form input, .form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  font-size: 16px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+.btn {
+  padding: 8px 18px;
+  font-size: 16px;
+  border: 0;
+  border-radius: 4px;
+  background: #2f80c9;
+  color: white;
+  cursor: pointer;
+}
+
+.error { color: #c0392b; margin-top: 4px; }
+.error-page h1 { color: #c0392b; }
+.empty { color: #777; padding: 20px; background: white; border: 1px dashed #bbb; border-radius: 6px; }
+
+.meta { display: grid; grid-template-columns: 120px 1fr; gap: 6px 15px; }
+.meta dt { color: #777; }
+.meta dd { margin: 0; }
+
+.list { background: white; border: 1px solid #ddd; border-radius: 6px; padding: 10px 20px; list-style: none; }
+.list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+.list li:last-child { border-bottom: 0; }
+
+code { background: #eef1f5; padding: 2px 6px; border-radius: 3px; }
+
+/* ===== Бейджи статусов занятий ===== */
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+.badge-planned {
+    background: #e8f4fd;
+    color: #1a6ea8;
+}
+
+.badge-not_marked {
+    background: #fff3e0;
+    color: #b45309;
+}
+
+.badge-marked {
+    background: #f1f8f1;
+    color: #2f6b36;
+}
+
+/* ===== Статистика на главной ===== */
+.stats-grid {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 24px 0;
+}
+
+.stat-card {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px 28px;
+    text-align: center;
+    min-width: 120px;
+}
+
+.stat-card .stat-value {
+    font-size: 2em;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.stat-card .stat-label {
+    font-size: 0.85em;
+    color: #6c757d;
+    margin-top: 6px;
+}
+
+.stat-marked     { border-color: #2f6b36; }
+.stat-not-marked { border-color: #b45309; }
+.stat-planned    { border-color: #1a6ea8; }
+
+/* ===== Ссылки-кнопки на главной ===== */
+.home-links {
+    display: flex;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+/* ===== Кнопка в навигации ===== */
+.btn-nav {
+    background: #0d6efd;
+    color: #fff !important;
+    padding: 4px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.btn-nav:hover {
+    background: #0b5ed7;
+}
+
+/* ===== Форма фильтра ===== */
+.filter-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.filter-form select {
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+}
+
+/* ===== Таблица деталей ===== */
+.detail-table {
+    border-collapse: collapse;
+    margin-bottom: 24px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.detail-table th,
+.detail-table td {
+    padding: 8px 12px;
+    border: 1px solid #dee2e6;
+    text-align: left;
+}
+
+.detail-table th {
+    background: #f8f9fa;
+    width: 160px;
+}
+
+/* ===== Форма создания занятия ===== */
+.create-form {
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.form-group.has-error input,
+.form-group.has-error select {
+    border-color: #dc3545;
+}
+
+.error-msg {
+    display: block;
+    color: #dc3545;
+    font-size: 0.85em;
+    margin-top: 3px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* ===== Кнопки ===== */
+.btn {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #212529;
+    background: #f8f9fa;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.btn-primary {
+    background: #0d6efd;
+    border-color: #0d6efd;
+    color: #fff;
+}
+
+.btn:hover { background: #e9ecef; }
+.btn-primary:hover { background: #0b5ed7; border-color: #0b5ed7; }
+
+/* ===== Пустое состояние ===== */
+.empty-msg {
+    color: #6c757d;
+    font-style: italic;
+}
+
+/* ===== Отступ внизу таблицы ===== */
+.page-actions {
+    margin-top: 20px;
+}
