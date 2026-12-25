@@ -88,6 +88,11 @@ class AttendanceApiController
             json_error('Ошибка валидации', 422, $errors);
         }
 
+        $lessonRepo = new LessonRepository();
+        if ($lessonRepo->find((int) $merged['lesson_id']) === null) {
+            json_error('Занятие с таким ID не найдено', 422, ['lesson_id' => 'Занятие не существует']);
+        }
+
         $updated = $repo->update((int) $id, $this->clean($data));
         json_response($updated);
     }
