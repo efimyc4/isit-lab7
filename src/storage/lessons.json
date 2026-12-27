@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "group_id": 1,
+        "discipline": "Базы данных",
+        "type": "Лекция",
+        "date": "2026-10-20",
+        "room": "А-101",
+        "status": "marked"
+    },
+    {
+        "id": 2,
+        "group_id": 2,
+        "discipline": "Базы данных",
+        "type": "Практика",
+        "date": "2026-10-21",
+        "room": "А-205",
+        "status": "not_marked"
+    },
+    {
+        "id": 3,
+        "group_id": 1,
+        "discipline": "Операционные системы",
+        "type": "Лекция",
+        "date": "2026-10-22",
+        "room": "Б-301",
+        "status": "marked"
+    },
+    {
+        "id": 4,
+        "group_id": 3,
+        "discipline": "Веб-разработка",
+        "type": "Лабораторная",
+        "date": "2026-10-23",
+        "room": "В-110",
+        "status": "marked"
+    },
+    {
+        "id": 5,
+        "group_id": 2,
+        "discipline": "Алгоритмы и структуры данных",
+        "type": "Лекция",
+        "date": "2026-10-25",
+        "room": "А-101",
+        "status": "planned"
+    },
+    {
+        "id": 6,
+        "group_id": 3,
+        "discipline": "Операционные системы",
+        "type": "Практика",
+        "date": "2026-10-26",
+        "room": "Б-205",
+        "status": "planned"
+    },
+    {
+        "id": 7,
+        "group_id": 1,
+        "discipline": "Веб-разработка",
+        "type": "Лабораторная",
+        "date": "2026-10-27",
+        "room": "В-110",
+        "status": "marked"
+    },
+    {
+        "id": 8,
+        "group_id": 1,
+        "discipline": "Тестовая дисциплина",
+        "type": "Лекция",
+        "date": "2026-11-01",
+        "room": "А-100",
+        "status": "planned"
+    },
+    {
+        "id": 9,
+        "group_id": 2,
+        "discipline": "Новая дисциплина",
+        "type": "Лекция",
+        "date": "2026-11-10",
+        "room": "А-200",
+        "status": "planned"
+    },
+    {
+        "id": 10,
+        "group_id": 1,
+        "discipline": "Скриншот",
+        "type": "Лекция",
+        "date": "2026-12-01",
+        "room": "А-100",
+        "status": "planned"
+    }
+]

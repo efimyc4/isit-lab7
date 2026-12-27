@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "lesson_id": 1,
+        "student_name": "Иванов Иван",
+        "status": "late",
+        "note": "Опоздал на 10 минут"
+    },
+    {
+        "id": 2,
+        "lesson_id": 1,
+        "student_name": "Петрова Мария",
+        "status": "absent",
+        "note": "Справка о болезни"
+    },
+    {
+        "id": 3,
+        "lesson_id": 1,
+        "student_name": "Сидоров Алексей",
+        "status": "late",
+        "note": "Опоздал на 15 минут"
+    },
+    {
+        "id": 4,
+        "lesson_id": 2,
+        "student_name": "Иванов Иван",
+        "status": "present",
+        "note": ""
+    },
+    {
+        "id": 5,
+        "lesson_id": 2,
+        "student_name": "Козлова Анна",
+        "status": "absent",
+        "note": ""
+    },
+    {
+        "id": 8,
+        "lesson_id": 3,
+        "student_name": "Новый Студент",
+        "status": "present",
+        "note": ""
+    }
+]
